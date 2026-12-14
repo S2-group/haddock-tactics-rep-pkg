@@ -1,0 +1,10 @@
+jupyter
+pandas
+numpy
+scipy
+statsmodels
+scikit-posthocs
+scikit-learn
+cliffs_delta
+matplotlib
+seaborn
